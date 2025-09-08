@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <title>Neowiz</title>
+    <!-- jquery 라이브러리 -->
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <!-- swiper -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <!-- 사용자 정의 -->
+    <script src="js/Neowiz.js"></script>
+    <link rel="stylesheet" href="css/Neowiz.css">
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <div class="sub-menu-bg"></div>
+            <div class="center-box">
+                <div class="left-group">
+                    <div class="logo">
+                        <a href="index.html"><img src="img/imgi_1_logo-neowiz@2x.png" alt="logo"></a>
+                    </div>
+                    <nav>
+                        <ul class="main-menu">
+                            <li>
+                                <a href="#">네오위즈</a>
+                                <ul class="sub-menu">
+                                    <li><a href="#">회사소개</a></li>
+                                    <li><a href="#">연혁</a></li>
+                                    <li><a href="#">문의하기</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#">게임</a>
+                                <ul class="sub-menu">
+                                    <li><a href="#">전체</a></li>
+                                    <li><a href="#">PC</a></li>
+                                    <li><a href="#">모바일</a></li>
+                                    <li><a href="#">콘솔</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#">홍보</a>
+                                <ul class="sub-menu">
+                                    <li><a href="#">보도자료</a></li>
+                                    <li><a href="#">네오위즈 스토리</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#">투자정보</a>
+                                <ul class="sub-menu">
+                                    <li><a href="#">기업지배구조</a></li>
+                                    <li><a href="#">공시정보</a></li>
+                                    <li><a href="#">주가정보</a></li>
+                                    <li><a href="#">재무정보</a></li>
+                                    <li><a href="#">IR자료</a></li>
+                                    <li><a href="#">공고</a></li>
+                                    <li><a href="#">지속가능경영</a></li>
+                                </ul>
+                            </li>
+                            <li>
+                                <a href="#">인재영입</a>
+                                <ul class="sub-menu">
+                                    <li><a href="#">지원안내</a></li>
+                                    <li><a href="#">진행 중인 공고</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="global">
+                    <a href="#">
+                        <img src="img/Global_Language.svg" alt="Global_Language">
+                        <span class="current-lang">KR</span>
+                    </a>
+                    <a href="#">
+                        <span>KR</span>
+                        <span>EN</span>
+                    </a>
+                </div>
+                <div class="menu-toggle-btn">
+                    <div class="menu-icon">
+                        <a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="40" height="27" viewBox="0 0 40 27" fill="none">
+                                <rect width="40" height="3" rx="1.5" fill="currentColor"></rect>
+                                <rect y="12" width="40" height="3" rx="1.5" fill="currentColor"></rect>
+                                <rect y="24" width="40" height="3" rx="1.5" fill="currentColor"></rect>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="close-icon">
+                        <a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="50" height="50" viewBox="0 0 50 50" fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M40.5525 11.0575L27.3655 24.2445L40.5515 37.4305C41.1375 38.0165 41.1375 38.9665 40.5515 39.5515C39.9665 40.1375 39.0165 40.1375 38.4305 39.5515L25.2445 26.3655L11.5895 40.0205C11.0035 40.6065 10.0555 40.6065 9.4695 40.0205C8.8845 39.4355 8.8845 38.4865 9.4695 37.9015L23.1255 24.2465L9.4395 10.5605C8.8535 9.9745 8.8535 9.0245 9.4395 8.4395C10.0245 7.8535 10.9745 7.8535 11.5605 8.4395L25.2465 22.1255L38.4335 8.9385C39.0185 8.3535 39.9675 8.3535 40.5525 8.9385C41.1375 9.5235 41.1375 10.4725 40.5525 11.0575Z" fill="currentColor"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <section class="s1">
+            <div class="main-bg-area">
+                <div class="swiper swiper1">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <img src="img/main_bg_1_2560x1230.png" alt="p의거짓">
+                            <img src="img/main_bg_mobile1_750x1435.png" alt="p의거짓 모바일">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="img/main_bg_2_2560x1230.png" alt="브라운더스트2">
+                            <img src="img/main_bg_mobile2_750x1435.png" alt="브라운더스트2 모바일">
+                        </div>
+                        <div class="swiper-slide">
+                            <img src="img/main_bg_3_2560x1230.png" alt="고양이와스프">
+                            <img src="img/main_bg_mobile3_750x1435.png" alt="고양이와 스프 모바일">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="center-box">
+                <div class="main-slide-area">
+                    <div class="swiper swiper2">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <img src="img/main_slide_bg_1_1280x510.png" alt="p의거짓">
+                                <img src="img/main_slide_bg_mobile1_670x1060.png" alt="p의거짓 모바일">
+                                <div class="slide-in-character">
+                                    <img src="img/slide_in_character_1.png" alt="p의거짓 캐릭터">
+                                    <img src="img/slide_in_character_mobile1_670x1125.png" alt="p의거짓 모바일 캐릭터">
+                                </div>
+                                <div class="slide-in-mobile-linear-gradient mobile-linear-gradient1"></div>
+                                <div class="slide-in-logo">
+                                    <img src="img/slide_LOGO-PC(505240).png" alt="p의거짓 로고">
+                                    <img src="img/slide_LOGO-MOBILE(606288).png" alt="p의거짓 로고 모바일">
+                                </div>
+                                <div class="slide-in-des">
+                                    <p>벨에포크 시대를 배경으로 펼쳐지는 잔혹동화 액션 게임</p>
+                                </div>
+                                <div class="slide-in-btns">
+                                    <ul>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g clip-path="url(#clip0_10064_6537)">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.9671 9.84128H18.0624V18.9385C18.0624 19.4855 17.6206 19.9273 17.0749 19.9273H13.3672C12.9774 19.9273 12.6618 19.6117 12.6618 19.2206V13.9103C12.6618 13.523 12.3475 13.2074 11.9601 13.2074H8.04079C7.65344 13.2074 7.3391 13.523 7.3391 13.9103V19.2206C7.3391 19.6117 7.02353 19.9273 6.63246 19.9273H2.92601C2.38025 19.9273 1.93721 19.4855 1.93721 18.9385V9.84128H1.03256C0.0784144 9.84128 -0.36339 8.65571 0.3581 8.02951L9.32536 0.251531C9.71272 -0.0838438 10.2882 -0.0838438 10.6755 0.251531L19.6428 8.02951C20.363 8.65571 19.9212 9.84128 18.9671 9.84128Z" fill="currentColor"></path>
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_10064_6537">
+                                                    <rect width="20" height="20" fill="white"></rect>
+                                                    </clipPath>
+                                                </defs>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.9148 3.3357C16.6476 3.37537 17.3727 3.49549 18.0791 3.69165C18.715 3.93188 19.2164 4.43439 19.4566 5.07025C19.7035 5.759 19.8478 6.47971 19.8831 7.21033C20.0032 8.72228 20.0308 10.2397 19.9657 11.755C19.9184 12.6498 19.8522 13.5479 19.7553 14.4395C19.698 14.9684 19.5238 15.4775 19.2461 15.9316C18.8329 16.6203 18.099 17.0534 17.2956 17.0809C16.4757 17.1349 15.377 17.2958 15.377 17.2958H4.62481C4.62481 17.2958 3.74541 17.1592 2.79659 17.0854C2.33375 17.0501 1.88413 16.9112 1.4819 16.6787C0.906659 16.3195 0.502225 15.742 0.362271 15.0775C0.159503 14.3193 0.052609 13.538 0.045997 12.7534C0.010733 11.42 -0.00910309 10.0855 0.00412091 8.75093C-0.0157151 7.76464 0.0768529 6.77945 0.279621 5.8141C0.451533 5.10992 0.691769 4.4377 1.31991 3.98808C1.74638 3.69275 2.24559 3.51973 2.76353 3.48667C3.37734 3.43157 4.62591 3.3335 4.62591 3.3335H15.9159L15.9148 3.3357ZM7.89665 13.2041L13.7571 9.99619L7.89665 6.78716V13.2041Z" fill="currentColor"></path>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.7507 0.666504H18.8176L12.1176 8.32087L20 18.7372H13.8291L8.99436 12.4203L3.464 18.7372H0.394568L7.56085 10.5499L0 0.666504H6.32847L10.6982 6.44027L15.7507 0.666504ZM14.6746 16.9027H16.3746L5.40482 2.40491H3.58186L14.6746 16.9027Z" fill="currentColor"></path>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/main_slide_bg_2_1280x510.png" alt="브라운더스트2">
+                                <img src="img/main_slide_bg_mobile2_670x1060.png" alt="브라운더스트2">
+                                <div class="slide-in-character">
+                                    <img src="img/slide_in_character_2.png" alt="브라운더스트2 캐릭터">
+                                    <img src="img/slide_in_character_mobile2_670x1125.png" alt="브라운더스트2 모바일 캐릭터">
+                                </div>
+                                <div class="slide-in-mobile-linear-gradient mobile-linear-gradient2"></div>
+                                <div class="slide-in-logo">
+                                    <img src="img/slide2_LOGO-PC(505240).png" alt="브라운더스트2 로고">
+                                    <img src="img/slide2_LOGO-MOBILE(606288).png" alt="브라운더스트2 로고 모바일">
+                                </div>
+                                <div class="slide-in-des">
+                                    <p>하이엔드 2D 그래픽으로 즐기는 명작 JRPG</p>
+                                </div>
+                                <div class="slide-in-btns btns-area2">
+                                    <ul>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g clip-path="url(#clip0_10064_6537)">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M18.9671 9.84128H18.0624V18.9385C18.0624 19.4855 17.6206 19.9273 17.0749 19.9273H13.3672C12.9774 19.9273 12.6618 19.6117 12.6618 19.2206V13.9103C12.6618 13.523 12.3475 13.2074 11.9601 13.2074H8.04079C7.65344 13.2074 7.3391 13.523 7.3391 13.9103V19.2206C7.3391 19.6117 7.02353 19.9273 6.63246 19.9273H2.92601C2.38025 19.9273 1.93721 19.4855 1.93721 18.9385V9.84128H1.03256C0.0784144 9.84128 -0.36339 8.65571 0.3581 8.02951L9.32536 0.251531C9.71272 -0.0838438 10.2882 -0.0838438 10.6755 0.251531L19.6428 8.02951C20.363 8.65571 19.9212 9.84128 18.9671 9.84128Z" fill="currentColor"></path>
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_10064_6537">
+                                                    <rect width="20" height="20" fill="white"></rect>
+                                                    </clipPath>
+                                                </defs>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.9148 3.3357C16.6476 3.37537 17.3727 3.49549 18.0791 3.69165C18.715 3.93188 19.2164 4.43439 19.4566 5.07025C19.7035 5.759 19.8478 6.47971 19.8831 7.21033C20.0032 8.72228 20.0308 10.2397 19.9657 11.755C19.9184 12.6498 19.8522 13.5479 19.7553 14.4395C19.698 14.9684 19.5238 15.4775 19.2461 15.9316C18.8329 16.6203 18.099 17.0534 17.2956 17.0809C16.4757 17.1349 15.377 17.2958 15.377 17.2958H4.62481C4.62481 17.2958 3.74541 17.1592 2.79659 17.0854C2.33375 17.0501 1.88413 16.9112 1.4819 16.6787C0.906659 16.3195 0.502225 15.742 0.362271 15.0775C0.159503 14.3193 0.052609 13.538 0.045997 12.7534C0.010733 11.42 -0.00910309 10.0855 0.00412091 8.75093C-0.0157151 7.76464 0.0768529 6.77945 0.279621 5.8141C0.451533 5.10992 0.691769 4.4377 1.31991 3.98808C1.74638 3.69275 2.24559 3.51973 2.76353 3.48667C3.37734 3.43157 4.62591 3.3335 4.62591 3.3335H15.9159L15.9148 3.3357ZM7.89665 13.2041L13.7571 9.99619L7.89665 6.78716V13.2041Z" fill="currentColor"></path>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg xmlns="http://www.w3.org/2000/svg" class="" viewBox="0 0 16 16" fill="none">
+                                                <g clip-path="url(#clip0_87_4294)">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M15.0074 15.8769H10.9926V9.77597H13.0406L13.347 7.39874H10.9926V5.88059C10.9926 5.19197 11.184 4.72305 12.171 4.72305L13.4301 4.72243V2.59628C13.2123 2.56735 12.4652 2.50212 11.5957 2.50212C9.78028 2.50212 8.53782 3.61043 8.53782 5.64489V7.39874H6.48489V9.77597H8.53782V15.8769H0.992585C0.51197 15.8769 0.123047 15.4874 0.123047 15.0074V0.992585C0.123047 0.51197 0.51197 0.123047 0.992585 0.123047H15.0074C15.4874 0.123047 15.8769 0.51197 15.8769 0.992585V15.0074C15.8769 15.4874 15.4874 15.8769 15.0074 15.8769Z" fill="currentColor"></path>
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_87_4294">
+                                                    <rect width="16" height="16" fill="white"></rect>
+                                                    </clipPath>
+                                                </defs>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.7507 0.666504H18.8176L12.1176 8.32087L20 18.7372H13.8291L8.99436 12.4203L3.464 18.7372H0.394568L7.56085 10.5499L0 0.666504H6.32847L10.6982 6.44027L15.7507 0.666504ZM14.6746 16.9027H16.3746L5.40482 2.40491H3.58186L14.6746 16.9027Z" fill="currentColor"></path>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <img src="img/main_slide_bg_3_1280x510.png" alt="고양이와스프">
+                                <img src="img/main_slide_bg_mobile3_670x1060.png" alt="고양이와스프">
+                                <div class="slide-in-character">
+                                    <img src="img/slide_in_character_3.png" alt="고양이와스프 캐릭터">
+                                    <img src="img/slide_in_character_mobile3_670x1125.png" alt="고양이와스프 모바일 캐릭터">
+                                </div>
+                                <div class="slide-in-mobile-linear-gradient mobile-linear-gradient3"></div>
+                                <div class="slide-in-logo">
+                                    <img src="img/slide3_LOGO-PC(505240).png" alt="고양이와스프 로고">
+                                    <img src="img/slide3_LOGO-MOBILE(606288).png" alt="고양이와스프 로고">
+                                </div>
+                                <div class="slide-in-des">
+                                    <p>집사들을 위한 힐링 방치형 고양이 게임</p>
+                                </div>
+                                <div class="slide-in-btns">
+                                    <ul>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" width="20" height="20" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                                                <g id="Frame" clip-path="url(#clip0_5942_5165)">
+                                                    <path id="Vector" fill-rule="evenodd" clip-rule="evenodd" d="M12.6668 5.45965C12.5742 5.53145 10.9391 6.45307 10.9391 8.50208C10.9391 10.8722 13.0197 11.7108 13.082 11.7314C13.0724 11.7827 12.7515 12.8799 11.985 13.9978C11.3016 14.9817 10.5878 15.9641 9.50196 15.9641C8.41619 15.9641 8.1367 15.3331 6.88323 15.3331C5.66166 15.3331 5.22743 15.9847 4.23422 15.9847C3.241 15.9847 2.54794 15.0744 1.75118 13.9564C0.828241 12.6436 0.0825195 10.604 0.0825195 8.66816C0.0825195 5.56335 2.10085 3.91677 4.08728 3.91677C5.14277 3.91677 6.02257 4.60993 6.68525 4.60993C7.31594 4.60993 8.29963 3.87515 9.50034 3.87515C9.95543 3.87515 11.5906 3.91677 12.6668 5.45965ZM8.93032 2.56072C9.42692 1.97135 9.77821 1.15363 9.77821 0.335905C9.77821 0.222488 9.76859 0.10745 9.74794 0.0148926C8.93994 0.0451711 7.97862 0.553222 7.39897 1.22553C6.94389 1.74299 6.51918 2.56072 6.51918 3.38958C6.51918 3.51423 6.53994 3.63879 6.54956 3.67879C6.6006 3.68841 6.68363 3.69945 6.76667 3.69945C7.49163 3.69945 8.40343 3.21388 8.93032 2.56072Z" fill="currentColor"></path>
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_5942_5165">
+                                                    <rect width="13.1646" height="16" fill="white"></rect>
+                                                    </clipPath>
+                                                </defs>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <g clip-path="url(#clip0_10064_2916)">
+                                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M1.14502 19.7195L9.9672 10.9689L13.0767 14.0533L2.58899 19.8368C2.19068 20.0577 1.7025 20.0539 1.30571 19.8284L1.14502 19.7195ZM9.07767 10.087L0.666748 18.4286V1.74387L9.07767 10.087ZM14.3334 6.63932L18.4429 8.90503C18.8465 9.12818 19.0971 9.54629 19.0971 10.0002C19.0971 10.4533 18.8465 10.8714 18.4429 11.0946L14.2214 13.4227L10.8575 10.087L14.3334 6.63932ZM1.05211 0.360831C1.1275 0.288481 1.21204 0.225269 1.30571 0.171959C1.7025 -0.0542317 2.19068 -0.0572779 2.58899 0.16282L13.1895 6.00797L9.9672 9.20358L1.05211 0.360831Z" fill="currentColor"></path>
+                                                </g>
+                                                <defs>
+                                                    <clipPath id="clip0_10064_2916">
+                                                    <rect width="20" height="20" fill="white"></rect>
+                                                    </clipPath>
+                                                </defs>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path fill-rule="evenodd" clip-rule="evenodd" d="M19.4054 17.0212C18.8824 18.0485 18.048 18.8829 17.0221 19.4052C15.8549 19.9998 14.328 19.9998 11.273 19.9998H8.72774C5.67265 19.9998 4.1451 19.9998 2.9786 19.4052C1.95197 18.8829 1.11758 18.0485 0.594623 17.0212C4.55859e-06 15.8547 0 14.3278 0 11.2727V8.72753C0 5.67314 4.55859e-06 4.1449 0.594623 2.9784C1.11758 1.95177 1.95197 1.11807 2.9786 0.594418C4.1451 0.000488363 5.67265 0.000488281 8.72774 0.000488281H11.273C14.328 0.000488281 15.8549 0.000488363 17.0221 0.594418C18.048 1.11807 18.8824 1.95177 19.4054 2.9784C20 4.1449 20 5.67314 20 8.72753V11.2727C20 14.3278 20 15.8547 19.4054 17.0212ZM18.1817 8.72753C18.1817 7.16967 18.1803 6.11135 18.1135 5.2928C18.0487 4.49561 17.9309 4.08841 17.7855 3.80384C17.4369 3.11896 16.8808 2.56362 16.1966 2.21498C15.9121 2.07028 15.5049 1.95177 14.707 1.88632C13.8891 1.81948 12.8301 1.81811 11.273 1.81811H8.72774C7.16988 1.81811 6.11155 1.81948 5.29301 1.88632C4.49582 1.95177 4.08792 2.07028 3.80405 2.21498C3.11986 2.56362 2.56313 3.11896 2.21449 3.80384C2.0698 4.08841 1.95198 4.49561 1.88652 5.2928C1.81969 6.11135 1.81831 7.16967 1.81831 8.72753V11.2727C1.81831 12.8306 1.81969 13.8882 1.88652 14.7075C1.95198 15.5047 2.0698 15.9119 2.21449 16.1964C2.56313 16.8806 3.11986 17.4367 3.80405 17.7853C4.08792 17.9307 4.49582 18.0485 5.29301 18.1133C6.11155 18.1801 7.16988 18.1822 8.72774 18.1822H11.273C12.8301 18.1822 13.8891 18.1801 14.707 18.1133C15.5049 18.0485 15.9121 17.9307 16.1966 17.7853C16.8808 17.4367 17.4369 16.8806 17.7855 16.1964C17.9309 15.9119 18.0487 15.5047 18.1135 14.7075C18.1803 13.8882 18.1817 12.8306 18.1817 11.2727V8.72753ZM15.4546 5.45472C14.953 5.45472 14.5458 5.0482 14.5458 4.54591C14.5458 4.04362 14.953 3.63641 15.4546 3.63641C15.9569 3.63641 16.3641 4.04362 16.3641 4.54591C16.3641 5.0482 15.9569 5.45472 15.4546 5.45472ZM10.0003 15.4551C6.98798 15.4551 4.54542 13.0125 4.54542 10.0001C4.54542 6.98777 6.98798 4.54591 10.0003 4.54591C13.0127 4.54591 15.4546 6.98777 15.4546 10.0001C15.4546 13.0125 13.0127 15.4551 10.0003 15.4551ZM10.0003 6.36353C7.99187 6.36353 6.36373 7.99167 6.36373 10.0001C6.36373 12.0086 7.99187 13.6368 10.0003 13.6368C12.0088 13.6368 13.6363 12.0086 13.6363 10.0001C13.6363 7.99167 12.0088 6.36353 10.0003 6.36353Z" fill="currentColor"></path>
+                                                </svg>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="swiper-button-next">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="8" height="11" viewBox="0 0 8 11" fill="none">
+                                <g clip-path="url(#clip0_5296_2355)">
+                                    <path fill-rule="evenodd" clip-rule="evenodd" d="M7.03003 5.49C7.03003 5.23 6.92003 4.98 6.72003 4.8L1.83003 0.290005C1.41003 -0.0899951 0.740029 -0.0899951 0.320029 0.290005C-0.0999708 0.670005 -0.0999708 1.3 0.320029 1.68L4.46003 5.49L0.320029 9.3C-0.0999708 9.68001 -0.0999708 10.31 0.320029 10.69C0.740029 11.07 1.41003 11.07 1.83003 10.69L6.72003 6.18C6.92003 6 7.03003 5.75 7.03003 5.48V5.49Z" fill="currentColor"></path>
+                                </g>
+                                <defs>
+                                    <clipPath id="clip0_5296_2355">
+                                    <rect width="7.03" height="10.98" fill="white" transform="matrix(-1 0 0 1 7.03003 0)"></rect>
+                                    </clipPath>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="swiper-button-prev">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="8" height="11" viewBox="0 0 8 11" fill="none">
+                            <g clip-path="url(#clip0_312_12071)">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M0 5.48988C0 5.22988 0.11 4.97988 0.31 4.79988L5.2 0.289883C5.62 -0.0901172 6.29 -0.0901172 6.71 0.289883C7.13 0.669883 7.13 1.29988 6.71 1.67988L2.57 5.48988L6.71 9.29988C7.13 9.67988 7.13 10.3099 6.71 10.6899C6.29 11.0699 5.62 11.0699 5.2 10.6899L0.31 6.17988C0.11 5.99988 0 5.74988 0 5.47988V5.48988Z" fill="currentColor"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_312_12071">
+                                <rect width="7.03" height="10.98" fill="white"></rect>
+                                </clipPath>
+                            </defs>
+                            </svg>
+                        </div>
+                        <div class="play-pause">
+                            <div class="play">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="svg--inherit" viewBox="0 0 20 20" fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M13.4738 9.05845C13.8109 9.25683 13.8109 9.74405 13.4738 9.94243L6.77503 14.9277C6.43274 15.1302 6 14.8835 6 14.4857V4.51519C6 4.1174 6.43274 3.86968 6.77503 4.07217L13.4738 9.05845Z" fill="currentColor"></path>
+                                </svg>
+                            </div>
+                            <div class="pause">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="svg--icon-pause"     viewBox="0 0 7 11" fill="none">
+                                <rect width="1" height="5" rx="1" fill="currentColor"></rect>
+                                <rect x="3" width="1" height="5" rx="1" fill="currentColor"></rect>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </section>
+        <section class="s2">
+            <div class="center-box">
+                <h2>NEWS</h2>
+                <div class="news-area">
+                    <div class="left-news">
+                        <ul>
+                            <li>
+                                <a href="#">
+                                    <div class="news-bg"></div>
+                                    <div class="news-blur"></div>
+                                    <div class="news-text">
+                                        <p>네오위즈 ‘고양이와 스프’, ‘클럽디 오아시스’와 콜라보 이벤트 진행</p>
+                                        <span>2025.07.22</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="news-bg"></div>
+                                    <div class="news-blur"></div>
+                                    <div class="news-text">
+                                        <p>네오위즈, '코어블레이저 게임...</p>
+                                        <span>2025.07.21</span>
+                                    </div>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="#">
+                                    <div class="news-bg"></div>
+                                    <div class="news-blur"></div>
+                                    <div class="news-text">
+                                        <p>네오위즈 ‘디제이맥스 리스펙...</p>
+                                        <span>2025.07.21</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="right-news">
+                        <div class="top-picks">
+                            <h3>Top Picks</h3>
+                            <div class="top-picks-group">
+                                <div class="top-picks-content">
+                                    <a href="#" class="top-picks-text">P의거짓 오케스트라 콘서트</a>
+                                    <a href="#" class="top-picks-text">오마이앤</a>
+                                    <a href="#" class="top-picks-text">P의거짓DLC</a>
+                                    <a href="#" class="top-picks-text">P의거짓: 서곡</a>
+                                    <a href="#" class="top-picks-text">피망뉴맞고</a>
+                                    <a href="#" class="top-picks-text">대학생서포터즈</a>
+                                    <a href="#" class="top-picks-text">쉐이프오브드림즈</a>
+                                    <a href="#" class="top-picks-text">P의 거짓</a>
+                                    <a href="#" class="top-picks-text">P의 거짓 DLC</a>
+                                    <a href="#" class="top-picks-text">아바</a>
+                                    <a href="#" class="top-picks-text">청강문화산업대학교</a>
+                                    <a href="#" class="top-picks-text">네오위즈어워드</a>
+                                    <a href="#" class="top-picks-text">머지서바이벌</a>
+                                    <a href="#" class="top-picks-text">브라운더스트2</a>
+                                    <a href="#" class="top-picks-text">스팀할인</a>
+                                    <a href="#" class="top-picks-text">네오위즈X자카자네</a>
+                                    <a href="#" class="top-picks-text">아이돌리프라이드</a>
+                                    <a href="#" class="top-picks-text">디제이맥스</a>
+                                    <a href="#" class="top-picks-text">디제이맥스리스펙트V</a>
+                                    <a href="#" class="top-picks-text">DLC</a>
+                                    <a href="#" class="top-picks-text">고양이와 스프</a>
+                                    <a href="#" class="top-picks-text">인텔라X</a>
+                                    <a href="#" class="top-picks-text">안녕서울</a>
+                                    <a href="#" class="top-picks-text">산나비</a>
+                                </div>
+                            </div>
+                            <div class="top-picks-btn"><a href="#">Learn More</a></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="s3">
+            <div class="games-area">
+                <h3>GAMES</h3>
+                <div class="games-rolling">
+                    <div class="swiper swiper3">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_1_420x220.jpeg" alt="p의거짓">
+                                </div>
+                                <div class="games-title">
+                                    <p>P의 거짓</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_2_420x220.png" alt="DB2">
+                                </div>
+                                <div class="games-title">
+                                    <p>브라운더스트2</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_3_420x220.png" alt="고양이와스프">
+                                </div>
+                                <div class="games-title">
+                                    <p>고양이와 스프</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_4_420x220.png" alt="디제이맥스리스펙트V">
+                                </div>
+                                <div class="games-title">
+                                    <p>디제이맥스 리스펙트V</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_1_420x220.jpeg" alt="p의거짓">
+                                </div>
+                                <div class="games-title">
+                                    <p>P의 거짓</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_2_420x220.png" alt="DB2">
+                                </div>
+                                <div class="games-title">
+                                    <p>브라운더스트2</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_3_420x220.png" alt="고양이와스프">
+                                </div>
+                                <div class="games-title">
+                                    <p>고양이와 스프</p>
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="games-image">
+                                    <img src="img/Games_Rolling_slide_4_420x220.png" alt="디제이맥스리스펙트V">
+                                </div>
+                                <div class="games-title">
+                                    <p>디제이맥스 리스펙트V</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="games-btn">
+                    <div class="games-btn-text">
+                        <a href="#"><p>Learn More</p></a>
+                    </div>
+                    <div class="games-btn-icon">
+                        <a href="#">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="svg--icon-btn-more" viewBox="0 0 17 13" fill="none">
+                            <g clip-path="url(#clip0_8_540)">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.949 7.21589L11.337 11.8239C10.944 12.2169 10.307 12.2169 9.91398 11.8239C9.52098 11.4309 9.52098 10.7939 9.91398 10.4019L12.808 7.50989H1.76198C1.20698 7.50989 0.755981 7.05989 0.755981 6.50389C0.755981 5.94889 1.20698 5.49889 1.76198 5.49889H12.808L9.91398 2.60689C9.52098 2.21389 9.52098 1.57789 9.91398 1.18489C10.307 0.791887 10.944 0.791887 11.337 1.18489L15.949 5.79289C16.138 5.98189 16.243 6.23789 16.243 6.50489C16.243 6.77089 16.138 7.02689 15.949 7.21589Z" fill="currentColor"></path>
+                            </g>
+                            <defs>
+                                <clipPath id="clip0_8_540">
+                                <rect width="17" height="13" fill="white"></rect>
+                                </clipPath>
+                            </defs>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="s4">
+            <div class="center-box">
+                <h2>CAREERS</h2>
+                <div class="careers-area">
+                    <div class="left-area">
+                        <div class="careers-image">
+                            <img src="img/careers___________1034x440.png" alt="careers">
+                        </div>
+                        <div class="careers-des-btn">
+                            <div class="careers-des">
+                                <h3>새로운 도전을 위한 문이 열렸습니다.</h3>
+                                <div class="careers-des-pc">
+                                    <p>지금 우리와 함께 새로운 게임의 세계를 만들어나갈 준비가 되셨나요?</p>
+                                </div>
+                                <div class="careers-des-mobile">
+                                    <p>지금 우리와 함께 새로운 게임의 세계를</p>
+                                    <p>만들어나갈 준비가 되셨나요?</p>
+                                </div>
+                            </div>
+                            <div class="careers-btn">
+                                <a href="#">Positions 37</a>
+                                <a href="#">Explore Careers</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-area">
+                        <div class="job-category">
+                            <h3>Job Category</h3>
+                            <div class="job-category-group">
+                                <div class="job-category-content">
+                                    <a href="#" class="job-category-text">ROUND8</a>
+                                    <a href="#" class="job-category-text">게임개발_기획</a>
+                                    <a href="#" class="job-category-text">Lies of P</a>
+                                    <a href="#" class="job-category-text">게임서비스</a>
+                                    <a href="#" class="job-category-text">QA</a>
+                                    <a href="#" class="job-category-text">Project Management</a>
+                                    <a href="#" class="job-category-text">사운드 및 영상</a>
+                                    <a href="#" class="job-category-text">게임기획</a>
+                                    <a href="#" class="job-category-text">게임그래픽</a>
+                                    <a href="#" class="job-category-text">게임프로그래밍</a>
+                                    <a href="#" class="job-category-text">인재 POOL</a>
+                                    <a href="#" class="job-category-text">콘텐츠 기획</a>
+                                    <a href="#" class="job-category-text">ゲームブランドマネージャー</a>
+                                    <a href="#" class="job-category-text">コミュニティマネージャー</a>
+                                    <a href="#" class="job-category-text">기술</a>
+                                    <a href="#" class="job-category-text">게임사업</a>
+                                    <a href="#" class="job-category-text">Marketing</a>
+                                    <a href="#" class="job-category-text">경영지원</a>
+                                    <a href="#" class="job-category-text">로컬라이제이션</a>
+                                    <a href="#" class="job-category-text">마케팅</a>
+                                    <a href="#" class="job-category-text">정규직(Regular)</a>
+                                    <a href="#" class="job-category-text">프리랜서(Freelancer)</a>
+                                    <a href="#" class="job-category-text">正社員</a>
+                                    <a href="#" class="job-category-text">계약직(Contractor)</a>
+                                    <a href="#" class="job-category-text">인턴(Intern)</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="s5">
+            <div class="contact-us-area">
+                <div class="center-box">
+                    <div class="contact-left-area">
+                        <h3>CONTACT US</h3>
+                        <h4>우리가 찾는 것은 훌륭한 게임입니다.</h4>
+                        <p>게임 관련 위한 모든 제휴 제안과 문의 환영합니다.</p>
+                        <div class="contact-btn">
+                            <div class="contact-btn-text">
+                                <a href="#">Get Connect</a>
+                            </div>
+                            <div class="contact-btn-icon">
+                                <a href="#">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="svg--icon-btn-more" viewBox="0 0 17 13" fill="none">
+                                    <g clip-path="url(#clip0_8_540)">
+                                        <path fill-rule="evenodd" clip-rule="evenodd" d="M15.949 7.21589L11.337 11.8239C10.944 12.2169 10.307 12.2169 9.91398 11.8239C9.52098 11.4309 9.52098 10.7939 9.91398 10.4019L12.808 7.50989H1.76198C1.20698 7.50989 0.755981 7.05989 0.755981 6.50389C0.755981 5.94889 1.20698 5.49889 1.76198 5.49889H12.808L9.91398 2.60689C9.52098 2.21389 9.52098 1.57789 9.91398 1.18489C10.307 0.791887 10.944 0.791887 11.337 1.18489L15.949 5.79289C16.138 5.98189 16.243 6.23789 16.243 6.50489C16.243 6.77089 16.138 7.02689 15.949 7.21589Z" fill="currentColor"></path>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_8_540">
+                                        <rect width="17" height="13" fill="white"></rect>
+                                        </clipPath>
+                                    </defs>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-right-area">
+                        <div class="map">
+                            <div class="swiper swiper4">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <img src="img/map_01__________902x250.png" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="img/map_02__________902x250.png" alt="">
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <img src="img/map_03__________902x250.png" alt="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer class="footer-pc">
+            <div class="center-box">
+                <div class="footer-left-area">
+                    <div class="footer-content1">
+                        <a href="#">개인정보처리방침</a>
+                        <a href="#">문의하기</a>
+                    </div>
+                    <div class="footer-content2">
+                        <p>사업자등록번호 120-87-14245통신판매업 신고번호 제 2010-경기성남-0562호</p>
+                        <a href="#">사업자정보확인</a>
+                    </div>
+                    <div class="footer-content3">
+                        <p>© NEOWIZ All rights reserved.</p>
+                    </div>
+                </div>
+                <div class="footer-right-area">
+                    <div class="footer-icon">
+                        <div class="icon-youtube icons">
+                            <a href="#">
+                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.9148 3.3357C16.6476 3.37537 17.3727 3.49549 18.0791 3.69165C18.715 3.93188 19.2164 4.43439 19.4566 5.07025C19.7035 5.759 19.8478 6.47971 19.8831 7.21033C20.0032 8.72228 20.0308 10.2397 19.9657 11.755C19.9184 12.6498 19.8522 13.5479 19.7553 14.4395C19.698 14.9684 19.5238 15.4775 19.2461 15.9316C18.8329 16.6203 18.099 17.0534 17.2956 17.0809C16.4757 17.1349 15.377 17.2958 15.377 17.2958H4.62481C4.62481 17.2958 3.74541 17.1592 2.79659 17.0854C2.33375 17.0501 1.88413 16.9112 1.4819 16.6787C0.906659 16.3195 0.502225 15.742 0.362271 15.0775C0.159503 14.3193 0.052609 13.538 0.045997 12.7534C0.010733 11.42 -0.00910309 10.0855 0.00412091 8.75093C-0.0157151 7.76464 0.0768529 6.77945 0.279621 5.8141C0.451533 5.10992 0.691769 4.4377 1.31991 3.98808C1.74638 3.69275 2.24559 3.51973 2.76353 3.48667C3.37734 3.43157 4.62591 3.3335 4.62591 3.3335H15.9159L15.9148 3.3357ZM7.89665 13.2041L13.7571 9.99619L7.89665 6.78716V13.2041Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="icon-instar icons">
+                            <a href="#">
+                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M19.4054 17.0212C18.8824 18.0485 18.048 18.8829 17.0221 19.4052C15.8549 19.9998 14.328 19.9998 11.273 19.9998H8.72774C5.67265 19.9998 4.1451 19.9998 2.9786 19.4052C1.95197 18.8829 1.11758 18.0485 0.594623 17.0212C4.55859e-06 15.8547 0 14.3278 0 11.2727V8.72753C0 5.67314 4.55859e-06 4.1449 0.594623 2.9784C1.11758 1.95177 1.95197 1.11807 2.9786 0.594418C4.1451 0.000488363 5.67265 0.000488281 8.72774 0.000488281H11.273C14.328 0.000488281 15.8549 0.000488363 17.0221 0.594418C18.048 1.11807 18.8824 1.95177 19.4054 2.9784C20 4.1449 20 5.67314 20 8.72753V11.2727C20 14.3278 20 15.8547 19.4054 17.0212ZM18.1817 8.72753C18.1817 7.16967 18.1803 6.11135 18.1135 5.2928C18.0487 4.49561 17.9309 4.08841 17.7855 3.80384C17.4369 3.11896 16.8808 2.56362 16.1966 2.21498C15.9121 2.07028 15.5049 1.95177 14.707 1.88632C13.8891 1.81948 12.8301 1.81811 11.273 1.81811H8.72774C7.16988 1.81811 6.11155 1.81948 5.29301 1.88632C4.49582 1.95177 4.08792 2.07028 3.80405 2.21498C3.11986 2.56362 2.56313 3.11896 2.21449 3.80384C2.0698 4.08841 1.95198 4.49561 1.88652 5.2928C1.81969 6.11135 1.81831 7.16967 1.81831 8.72753V11.2727C1.81831 12.8306 1.81969 13.8882 1.88652 14.7075C1.95198 15.5047 2.0698 15.9119 2.21449 16.1964C2.56313 16.8806 3.11986 17.4367 3.80405 17.7853C4.08792 17.9307 4.49582 18.0485 5.29301 18.1133C6.11155 18.1801 7.16988 18.1822 8.72774 18.1822H11.273C12.8301 18.1822 13.8891 18.1801 14.707 18.1133C15.5049 18.0485 15.9121 17.9307 16.1966 17.7853C16.8808 17.4367 17.4369 16.8806 17.7855 16.1964C17.9309 15.9119 18.0487 15.5047 18.1135 14.7075C18.1803 13.8882 18.1817 12.8306 18.1817 11.2727V8.72753ZM15.4546 5.45472C14.953 5.45472 14.5458 5.0482 14.5458 4.54591C14.5458 4.04362 14.953 3.63641 15.4546 3.63641C15.9569 3.63641 16.3641 4.04362 16.3641 4.54591C16.3641 5.0482 15.9569 5.45472 15.4546 5.45472ZM10.0003 15.4551C6.98798 15.4551 4.54542 13.0125 4.54542 10.0001C4.54542 6.98777 6.98798 4.54591 10.0003 4.54591C13.0127 4.54591 15.4546 6.98777 15.4546 10.0001C15.4546 13.0125 13.0127 15.4551 10.0003 15.4551ZM10.0003 6.36353C7.99187 6.36353 6.36373 7.99167 6.36373 10.0001C6.36373 12.0086 7.99187 13.6368 10.0003 13.6368C12.0088 13.6368 13.6363 12.0086 13.6363 10.0001C13.6363 7.99167 12.0088 6.36353 10.0003 6.36353Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="icon-twitter icons">
+                            <a href="#">
+                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.7507 0.666504H18.8176L12.1176 8.32087L20 18.7372H13.8291L8.99436 12.4203L3.464 18.7372H0.394568L7.56085 10.5499L0 0.666504H6.32847L10.6982 6.44027L15.7507 0.666504ZM14.6746 16.9027H16.3746L5.40482 2.40491H3.58186L14.6746 16.9027Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="icon-linkedin icons">
+                            <a href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M17.8333 2H6.16667C3.86617 2 2 3.86522 2 6.16571V17.8333C2 20.1338 3.86617 22 6.16667 22H17.8333C20.1348 22 22 20.1338 22 17.8333V6.16571C22 3.86522 20.1348 2 17.8333 2ZM8.66667 17.8333H6.16667V8.66667H8.66667V17.8333ZM7.41619 7.60997C6.61149 7.60997 5.95857 6.95132 5.95857 6.13994C5.95857 5.32761 6.61149 4.66991 7.41619 4.66991C8.22184 4.66991 8.87476 5.32761 8.87476 6.13994C8.87476 6.95132 8.22279 7.60997 7.41619 7.60997ZM18.6667 17.8333H16.1667V13.1627C16.1667 10.3562 12.8333 10.5691 12.8333 13.1627V17.8333H10.3333V8.66667H12.8333V10.1367C13.9969 7.98225 18.6667 7.82283 18.6667 12.2005V17.8333Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-familysite">
+                        <div class="familysite-title">
+                            <a href="#">
+                                <p>Family Site</p>
+                                <span></span>
+                            </a>
+                        </div>
+                        <div class="familysite-menu">
+                            <ul>
+                                <li><a href="#">NEOWIZ HOLDINGS</a></li>
+                                <li><a href="#">NEOWIZ GameOn</a></li>
+                                <li><a href="#">FOUNDATION</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <footer class="footer-mobile">
+            <div class="center-box">
+                <div class="footer-right-area">
+                    <div class="footer-icon">
+                        <div class="icon-youtube icons">
+                            <a href="#">
+                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.9148 3.3357C16.6476 3.37537 17.3727 3.49549 18.0791 3.69165C18.715 3.93188 19.2164 4.43439 19.4566 5.07025C19.7035 5.759 19.8478 6.47971 19.8831 7.21033C20.0032 8.72228 20.0308 10.2397 19.9657 11.755C19.9184 12.6498 19.8522 13.5479 19.7553 14.4395C19.698 14.9684 19.5238 15.4775 19.2461 15.9316C18.8329 16.6203 18.099 17.0534 17.2956 17.0809C16.4757 17.1349 15.377 17.2958 15.377 17.2958H4.62481C4.62481 17.2958 3.74541 17.1592 2.79659 17.0854C2.33375 17.0501 1.88413 16.9112 1.4819 16.6787C0.906659 16.3195 0.502225 15.742 0.362271 15.0775C0.159503 14.3193 0.052609 13.538 0.045997 12.7534C0.010733 11.42 -0.00910309 10.0855 0.00412091 8.75093C-0.0157151 7.76464 0.0768529 6.77945 0.279621 5.8141C0.451533 5.10992 0.691769 4.4377 1.31991 3.98808C1.74638 3.69275 2.24559 3.51973 2.76353 3.48667C3.37734 3.43157 4.62591 3.3335 4.62591 3.3335H15.9159L15.9148 3.3357ZM7.89665 13.2041L13.7571 9.99619L7.89665 6.78716V13.2041Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="icon-instar icons">
+                            <a href="#">
+                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M19.4054 17.0212C18.8824 18.0485 18.048 18.8829 17.0221 19.4052C15.8549 19.9998 14.328 19.9998 11.273 19.9998H8.72774C5.67265 19.9998 4.1451 19.9998 2.9786 19.4052C1.95197 18.8829 1.11758 18.0485 0.594623 17.0212C4.55859e-06 15.8547 0 14.3278 0 11.2727V8.72753C0 5.67314 4.55859e-06 4.1449 0.594623 2.9784C1.11758 1.95177 1.95197 1.11807 2.9786 0.594418C4.1451 0.000488363 5.67265 0.000488281 8.72774 0.000488281H11.273C14.328 0.000488281 15.8549 0.000488363 17.0221 0.594418C18.048 1.11807 18.8824 1.95177 19.4054 2.9784C20 4.1449 20 5.67314 20 8.72753V11.2727C20 14.3278 20 15.8547 19.4054 17.0212ZM18.1817 8.72753C18.1817 7.16967 18.1803 6.11135 18.1135 5.2928C18.0487 4.49561 17.9309 4.08841 17.7855 3.80384C17.4369 3.11896 16.8808 2.56362 16.1966 2.21498C15.9121 2.07028 15.5049 1.95177 14.707 1.88632C13.8891 1.81948 12.8301 1.81811 11.273 1.81811H8.72774C7.16988 1.81811 6.11155 1.81948 5.29301 1.88632C4.49582 1.95177 4.08792 2.07028 3.80405 2.21498C3.11986 2.56362 2.56313 3.11896 2.21449 3.80384C2.0698 4.08841 1.95198 4.49561 1.88652 5.2928C1.81969 6.11135 1.81831 7.16967 1.81831 8.72753V11.2727C1.81831 12.8306 1.81969 13.8882 1.88652 14.7075C1.95198 15.5047 2.0698 15.9119 2.21449 16.1964C2.56313 16.8806 3.11986 17.4367 3.80405 17.7853C4.08792 17.9307 4.49582 18.0485 5.29301 18.1133C6.11155 18.1801 7.16988 18.1822 8.72774 18.1822H11.273C12.8301 18.1822 13.8891 18.1801 14.707 18.1133C15.5049 18.0485 15.9121 17.9307 16.1966 17.7853C16.8808 17.4367 17.4369 16.8806 17.7855 16.1964C17.9309 15.9119 18.0487 15.5047 18.1135 14.7075C18.1803 13.8882 18.1817 12.8306 18.1817 11.2727V8.72753ZM15.4546 5.45472C14.953 5.45472 14.5458 5.0482 14.5458 4.54591C14.5458 4.04362 14.953 3.63641 15.4546 3.63641C15.9569 3.63641 16.3641 4.04362 16.3641 4.54591C16.3641 5.0482 15.9569 5.45472 15.4546 5.45472ZM10.0003 15.4551C6.98798 15.4551 4.54542 13.0125 4.54542 10.0001C4.54542 6.98777 6.98798 4.54591 10.0003 4.54591C13.0127 4.54591 15.4546 6.98777 15.4546 10.0001C15.4546 13.0125 13.0127 15.4551 10.0003 15.4551ZM10.0003 6.36353C7.99187 6.36353 6.36373 7.99167 6.36373 10.0001C6.36373 12.0086 7.99187 13.6368 10.0003 13.6368C12.0088 13.6368 13.6363 12.0086 13.6363 10.0001C13.6363 7.99167 12.0088 6.36353 10.0003 6.36353Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="icon-twitter icons">
+                            <a href="#">
+                                <svg class="" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.7507 0.666504H18.8176L12.1176 8.32087L20 18.7372H13.8291L8.99436 12.4203L3.464 18.7372H0.394568L7.56085 10.5499L0 0.666504H6.32847L10.6982 6.44027L15.7507 0.666504ZM14.6746 16.9027H16.3746L5.40482 2.40491H3.58186L14.6746 16.9027Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="icon-linkedin icons">
+                            <a href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M17.8333 2H6.16667C3.86617 2 2 3.86522 2 6.16571V17.8333C2 20.1338 3.86617 22 6.16667 22H17.8333C20.1348 22 22 20.1338 22 17.8333V6.16571C22 3.86522 20.1348 2 17.8333 2ZM8.66667 17.8333H6.16667V8.66667H8.66667V17.8333ZM7.41619 7.60997C6.61149 7.60997 5.95857 6.95132 5.95857 6.13994C5.95857 5.32761 6.61149 4.66991 7.41619 4.66991C8.22184 4.66991 8.87476 5.32761 8.87476 6.13994C8.87476 6.95132 8.22279 7.60997 7.41619 7.60997ZM18.6667 17.8333H16.1667V13.1627C16.1667 10.3562 12.8333 10.5691 12.8333 13.1627V17.8333H10.3333V8.66667H12.8333V10.1367C13.9969 7.98225 18.6667 7.82283 18.6667 12.2005V17.8333Z" fill="currentColor"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="footer-familysite">
+                        <div class="familysite-title">
+                            <a href="#">
+                                <p>Family Site</p>
+                                <span></span>
+                            </a>
+                        </div>
+                        <div class="familysite-menu">
+                            <ul>
+                                <li><a href="#">NEOWIZ HOLDINGS</a></li>
+                                <li><a href="#">GameOn</a></li>
+                                <li><a href="#">FOUNDATION</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-left-area">
+                    <div class="footer-content1">
+                        <a href="#">개인정보처리방침</a>
+                        <a href="#">문의하기</a>
+                    </div>
+                    <div class="footer-content2">
+                        <p>사업자등록번호 120-87-14245통신판매업</p>
+                        <p>신고번호 제 2010-경기성남-0562호</p>
+                        <a href="#">사업자정보확인</a>
+                    </div>
+                    <div class="footer-content3">
+                        <p>© NEOWIZ All rights reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="scroll-top">
+            <a href="#">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M10.2164 4.29333L14.8244 8.90533C15.2174 9.29833 15.2174 9.93533 14.8244 10.3283C14.4314 10.7213 13.7944 10.7213 13.4024 10.3283L10.5104 7.43433L10.5104 15.4803C10.5104 16.0353 10.0604 16.4863 9.50438 16.4863C8.94938 16.4863 8.49938 16.0353 8.49938 15.4803L8.49937 7.43433L5.60737 10.3283C5.21437 10.7213 4.57837 10.7213 4.18537 10.3283C3.79237 9.93533 3.79237 9.29833 4.18537 8.90533L8.79337 4.29333C8.98238 4.10433 9.23837 3.99933 9.50537 3.99933C9.77137 3.99933 10.0274 4.10433 10.2164 4.29333Z" fill="currentColor"></path>
+                </svg>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
